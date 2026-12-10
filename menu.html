@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Mojoistic's classic mojos, Filipino-inspired flavors, loaded mojos, and dip sauces.">
+  <title>Menu | Mojoistic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Mojoistic home">
+      <img class="site-logo" src="images/mojoistic-logo.png" alt="Mojoistic logo"
+           onerror="this.hidden=true; this.nextElementSibling.hidden=false;">
+      <span class="brand-fallback" hidden>Mojoistic</span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html">Home</a><a class="active" href="menu.html">Menu</a>
+      <a href="recipes.html">Recipes</a><a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a><a class="button button-small" href="#order">Order Now</a>
+    </nav>
+  </header>
+
+  <main class="menu-page menu-clean">
+    <section class="menu-hero">
+      <span class="eyebrow">GOOD FOOD. GOOD MOOD.</span>
+      <h1>Find your <span>mojo.</span></h1>
+      <p>From classic crunchy favorites to loaded Filipino-inspired creations, there's a flavor for every craving.</p>
+      <div class="menu-pills"><a href="#filipino">Filipino-inspired</a><a href="#classic">Classic</a><a href="#loaded">Loaded</a><a href="#extras">Dip sauces</a></div>
+    </section>
+
+    <section class="menu-section" id="filipino">
+      <div class="menu-section-heading"><div><span class="eyebrow">A LOCAL FAVORITE</span><h2>Filipino-inspired <span>flavors</span></h2><p>Big Filipino flavors on crispy mojos.</p></div></div>
+      <div class="menu-product-grid">
+        <article class="menu-product"><div class="menu-product-image"><img src="images/recipes/beef-tapa-najos.jpg" alt="Temporary illustrative Beef Tapa Na'Jos photo"></div><div class="menu-product-copy"><h3>Beef Tapa Na'Jos</h3><p>A savory, tapa-inspired loaded mojos favorite.</p></div></article>
+        <article class="menu-product"><div class="menu-product-image"><img src="images/recipes/salted-egg-jos.jpg" alt="Temporary illustrative Salted Egg'Jos photo"></div><div class="menu-product-copy"><h3>Salted Egg'Jos</h3><p>Creamy, rich salted egg-inspired flavor.</p></div></article>
+        <article class="menu-product"><div class="menu-product-image"><img src="images/recipes/chicken-sisig-mojos.jpg" alt="Temporary illustrative Chickn' Sisig Mojos photo"></div><div class="menu-product-copy"><h3>Chickn' Sisig Mojos</h3><p>A chicken-sisig inspired twist on crispy mojos.</p></div></article>
+        <article class="menu-product future-card"><div class="future-icon">＋</div><div class="menu-product-copy"><span class="product-tag">FUTURE FLAVOR</span><h3>More flavors coming</h3><p>This space is ready for new Filipino-inspired creations.</p><strong class="future-label">Coming soon</strong></div></article>
+      </div>
+      <p class="menu-footnote">Temporary photos are for website preview only. Replace them with your own product photos when available.</p>
+    </section>
+
+    <section class="bundle-banner">
+      <div><span class="eyebrow">SHARE THE JOY</span><h2>Bundle of Jo's</h2><p>All 3 Filipino-inspired flavors in one bundle.</p><small>Bundle details can be announced in a future update.</small></div>
+      <div class="bundle-price bundle-no-price"><span>ALL 3</span><strong>Filipino-inspired favorites</strong><small>One bundle</small></div>
+    </section>
+
+    <section class="menu-section" id="classic">
+      <div class="menu-section-heading"><div><span class="eyebrow">KEEP IT CLASSIC</span><h2>Classic <span>flavors</span></h2><p>Choose your size and your favorite seasoning.</p></div></div>
+      <div class="classic-layout">
+        <div class="price-menu classic-menu-list">
+          <div class="classic-menu-item"><div><h3>Original Mojos</h3><p>Golden potato wedges with a savory, classic seasoning.</p></div><span class="size-pills"><b>Small</b><b>Medium</b><b>Large</b></span></div>
+          <div class="classic-menu-item"><div><h3>Flavored Mojos</h3><p>Choose from Cheese, BBQ, or Sour Cream seasoning.</p></div><span class="size-pills"><b>Small</b><b>Medium</b><b>Large</b></span></div>
+        </div>
+        <div class="loaded-card" id="loaded"><span class="eyebrow">EXTRA INDULGENCE</span><img src="images/recipes/loaded-bacon-cheese.jpg" alt="Temporary illustrative Loaded Bacon and Cheese Mojos photo"><h3>Loaded Bacon & Cheese</h3><p>A loaded classic for an extra satisfying bite.</p></div>
+      </div>
+      <div class="future-flavors"><div><span class="future-icon">＋</span><div><b>More classic flavors?</b><p>Future flavor options can be added here when available.</p></div></div><span class="product-tag">EXPANDABLE MENU</span></div>
+    </section>
+
+    <section class="menu-section extras-section" id="extras">
+      <div class="menu-section-heading"><div><span class="eyebrow">THE PERFECT PAIRING</span><h2>Dip sauces <span>& add-ons</span></h2><p>Choose a dip to enjoy with your favorite mojos.</p></div></div>
+      <div class="extras-grid extras-grid-single">
+        <article class="extra-panel sauce-card"><img src="images/recipes/cheese-sauce.jpg" alt="Temporary illustrative cheese sauce photo"><div><span class="product-tag">DIP SAUCE</span><h3>Cheese Sauce</h3><p>A creamy, savory dip that pairs with crispy mojos.</p></div></article>
+        <article class="extra-panel sauce-card"><img src="images/recipes/garlic-mayo.jpg" alt="Temporary illustrative garlic mayo photo"><div><span class="product-tag">DIP SAUCE</span><h3>Garlic Mayo</h3><p>A smooth, garlicky mayo dip for an extra creamy bite.</p></div></article>
+      </div>
+    </section>
+
+    <section class="promo-section" id="promos">
+      <div class="promo-copy"><span class="eyebrow">SOMETHING EXTRA</span><h2>Promos & <span>special offers</span></h2><p>Check back for bundle deals, seasonal treats, and limited-time offers.</p></div>
+      <div class="promo-placeholder"><span class="promo-spark">✦</span><span class="product-tag">PROMO SPACE</span><h3>Your next special offer goes here!</h3><p>We'll feature active discounts and limited-time deals in this space.</p><span class="promo-status">No active promo posted yet</span></div>
+    </section>
+
+    <section class="menu-order-cta" id="order"><div><span class="eyebrow">CRAVING SOMETHING?</span><h2>Pick your flavor. We'll take it from here.</h2><p>Message us to confirm availability and place your order.</p></div><a class="button" href="#" data-messenger>Order via Messenger ↗</a></section>
+  </main>
+
+  <footer class="site-footer"><a class="brand brand-footer" href="index.html" aria-label="Mojoistic home">
+      <img class="site-logo site-logo-footer" src="images/mojoistic-logo.png" alt="Mojoistic logo"
+           onerror="this.hidden=true; this.nextElementSibling.hidden=false;">
+      <span class="brand-fallback" hidden>Mojoistic</span>
+    </a><p>Good food. Good mood. One crunchy bite at a time.</p><div class="footer-links"><a href="index.html">Home</a><a href="recipes.html">Recipes</a><a href="contact.html">Contact</a></div><small>© <span id="year"></span> Mojoistic. All rights reserved.</small></footer>
+  <a class="mobile-order" href="#" data-messenger>Order Now · Message Us</a>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+MOJOISTIC IMAGE FOLDER
+
+CUSTOM LOGO:
+1. Save your finished logo as: mojoistic-logo.png
+2. Place that file directly inside this images folder.
+3. The website header and footer on all five pages already look for this exact filename.
+4. Use a transparent PNG if possible. A high-resolution image is recommended.
+
+PRODUCT PHOTOS:
+You can also put your product photos in this folder, for example:
+- beef-tapa.jpg
+- salted-egg.jpg
+- chicken-sisig.jpg
+- loaded-mojos.jpg
+
+When adding product photos, make sure the image filename in the HTML matches the actual filename here.
+
+The logo is not included yet because your group will provide its own official design. Until you add mojoistic-logo.png, the website automatically displays the text-based Mojoistic fallback logo.

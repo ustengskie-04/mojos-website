@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Mojoistic-inspired recipes for Filipino-flavored mojos, classic seasonings, dips, and snack ideas.">
+  <title>Recipes | Mojoistic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Mojoistic home">
+      <img class="site-logo" src="images/mojoistic-logo.png" alt="Mojoistic logo"
+           onerror="this.hidden=true; this.nextElementSibling.hidden=false;">
+      <span class="brand-fallback" hidden>Mojoistic</span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a class="active" href="recipes.html">Recipes</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <a class="button button-small" href="menu.html">Explore Menu</a>
+    </nav>
+  </header>
+
+  <main class="recipes-page recipes-v2">
+    <section class="recipes-hero recipes-hero-v2">
+      <div class="recipes-hero-copy">
+        <span class="eyebrow">MOJOISTIC KITCHEN</span>
+        <h1>Our Mojo <span>Recipes</span></h1>
+        <p>Recreate your favorite Mojoistic flavors at home with easy, Filipino-inspired serving ideas.</p>
+        <div class="recipe-hero-note"><span>✦</span> Cook · Mix · Enjoy</div>
+      </div>
+      <div class="recipe-hero-art" aria-hidden="true">🥔</div>
+    </section>
+
+    <section class="recipe-controls" aria-label="Filter recipes">
+      <button class="recipe-filter active" type="button" data-filter="all">All Recipes</button>
+      <button class="recipe-filter" type="button" data-filter="signature">Signature Mojos</button>
+      <button class="recipe-filter" type="button" data-filter="classic">Classic Flavors</button>
+      <button class="recipe-filter" type="button" data-filter="extras">Dips & Extras</button>
+      <button class="recipe-filter" type="button" data-filter="ideas">Snack Ideas</button>
+    </section>
+
+    <section class="recipe-section" data-section="signature">
+      <div class="recipe-section-heading">
+        <div><span class="eyebrow">FILIPINO-INSPIRED FLAVORS</span><h2>Signature <span>Mojos</span></h2><p>Big Filipino flavors on crispy mojos.</p></div>
+        <span class="recipe-section-note">Home-style inspiration</span>
+      </div>
+      <div class="recipe-card-grid">
+        <article class="recipe-card-v2" data-category="signature">
+          <img src="images/recipes/beef-tapa-najos.jpg" alt="Illustrative beef tapa topped potato mojos" loading="lazy">
+          <div class="recipe-card-content">
+            <span class="recipe-tag">SIGNATURE MOJO</span><h3>Beef Tapa Na'Jos</h3>
+            <p>A savory, tapa-inspired topping with crispy mojos and a touch of garlic.</p>
+            <div class="recipe-meta"><span>◷ Prep 15 min</span><span>♨ Cook 20 min</span><span>Easy</span></div>
+            <details class="recipe-details"><summary>View Recipe <span>＋</span></summary>
+              <div class="recipe-detail-body"><b>Suggested ingredients · 2 servings</b><ul><li>2 servings cooked potato mojos</li><li>150 g beef tapa, cooked and sliced</li><li>1 tbsp chopped garlic</li><li>1 tbsp sliced spring onion</li><li>Optional: cheese sauce or garlic mayo</li></ul><b>Method</b><ol><li>Prepare the mojos until hot and crisp.</li><li>Cook the beef tapa with garlic until browned and fully cooked.</li><li>Arrange the mojos in a serving dish and add the beef tapa.</li><li>Finish with spring onion and an optional drizzle of sauce. Serve right away.</li></ol></div>
+            </details>
+          </div>
+        </article>
+
+        <article class="recipe-card-v2" data-category="signature">
+          <img src="images/recipes/salted-egg-jos.jpg" alt="Illustrative salted egg flavored potato mojos" loading="lazy">
+          <div class="recipe-card-content">
+            <span class="recipe-tag">SIGNATURE MOJO</span><h3>Salted Egg'Jos</h3>
+            <p>Crispy mojos coated in a creamy salted-egg-inspired sauce.</p>
+            <div class="recipe-meta"><span>◷ Prep 10 min</span><span>♨ Cook 15 min</span><span>Easy</span></div>
+            <details class="recipe-details"><summary>View Recipe <span>＋</span></summary>
+              <div class="recipe-detail-body"><b>Suggested ingredients · 2 servings</b><ul><li>2 servings cooked potato mojos</li><li>2 salted egg yolks, mashed</li><li>1 tbsp butter</li><li>2 tbsp milk or cream</li><li>Optional: chili flakes and spring onion</li></ul><b>Method</b><ol><li>Prepare the mojos until golden and crisp.</li><li>Melt butter over low heat, then stir in mashed salted egg yolks.</li><li>Add milk or cream gradually until the sauce is smooth.</li><li>Toss lightly with the mojos or spoon the sauce over them. Garnish as desired.</li></ol></div>
+            </details>
+          </div>
+        </article>
+
+        <article class="recipe-card-v2" data-category="signature">
+          <img src="images/recipes/chicken-sisig-mojos.jpg" alt="Illustrative chicken sisig inspired potato mojos" loading="lazy">
+          <div class="recipe-card-content">
+            <span class="recipe-tag">SIGNATURE MOJO</span><h3>Chickn' Sisig Mojos</h3>
+            <p>A chicken-sisig-inspired topping with onion, pepper, and creamy drizzle.</p>
+            <div class="recipe-meta"><span>◷ Prep 15 min</span><span>♨ Cook 20 min</span><span>Medium</span></div>
+            <details class="recipe-details"><summary>View Recipe <span>＋</span></summary>
+              <div class="recipe-detail-body"><b>Suggested ingredients · 2 servings</b><ul><li>2 servings cooked potato mojos</li><li>150 g boneless chicken, finely chopped</li><li>¼ cup chopped onion</li><li>1 tbsp soy sauce and calamansi juice to taste</li><li>Black pepper and optional garlic mayo</li></ul><b>Method</b><ol><li>Season the chicken with soy sauce, calamansi, and pepper.</li><li>Cook the chicken in a hot pan until fully cooked and lightly browned.</li><li>Add onion and cook until softened.</li><li>Spoon the chicken mixture over hot mojos and finish with a small drizzle of garlic mayo if desired.</li></ol></div>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="recipe-section" data-section="classic">
+      <div class="recipe-section-heading">
+        <div><span class="eyebrow">KEEP IT CLASSIC</span><h2>Classic <span>Flavors</span></h2><p>Simple, familiar seasonings for every mojos craving.</p></div>
+      </div>
+      <div class="recipe-card-grid recipe-card-grid-classic">
+        <article class="recipe-card-v2 recipe-card-compact" data-category="classic">
+          <img src="images/recipes/original-mojos.jpg" alt="Illustrative original seasoned potato mojos" loading="lazy">
+          <div class="recipe-card-content"><span class="recipe-tag">CLASSIC</span><h3>Original Mojos</h3><p>Golden potato wedges with a simple savory seasoning.</p><div class="recipe-meta"><span>◷ 25 min</span><span>Easy</span></div>
+            <details class="recipe-details"><summary>View Recipe <span>＋</span></summary><div class="recipe-detail-body"><b>Suggested ingredients · 2 servings</b><ul><li>2 medium potatoes, cut into wedges</li><li>1 tbsp cooking oil</li><li>½ tsp garlic powder</li><li>½ tsp paprika</li><li>Salt and black pepper to taste</li></ul><b>Method</b><ol><li>Rinse potato wedges and pat completely dry.</li><li>Toss with oil and seasonings.</li><li>Arrange in a single layer and bake at 220°C until golden and tender, turning once; or fry until crisp and cooked through.</li><li>Season lightly while hot and serve.</li></ol></div></details>
+          </div>
+        </article>
+        <article class="recipe-card-v2 recipe-card-compact" data-category="classic">
+          <img src="images/recipes/flavored-mojos.jpg" alt="Illustrative seasoned flavored potato mojos" loading="lazy">
+          <div class="recipe-card-content"><span class="recipe-tag">CLASSIC</span><h3>Flavored Mojos</h3><p>Choose a cheesy, smoky BBQ, or tangy sour-cream finish.</p><div class="recipe-meta"><span>◷ 25 min</span><span>Easy</span></div>
+            <details class="recipe-details"><summary>View Recipe <span>＋</span></summary><div class="recipe-detail-body"><b>Suggested ingredients · 2 servings</b><ul><li>2 servings hot, cooked original mojos</li><li>1–2 tsp cheese, BBQ, or sour cream seasoning</li><li>1 tsp oil or melted butter, if needed</li></ul><b>Method</b><ol><li>Prepare the original mojos.</li><li>While still hot, place them in a bowl with the selected seasoning.</li><li>Toss until evenly coated. Add a tiny amount of oil or butter if the seasoning needs help sticking.</li><li>Serve immediately.</li></ol></div></details>
+          </div>
+        </article>
+        <article class="recipe-card-v2 recipe-card-compact" data-category="classic">
+          <img src="images/recipes/loaded-bacon-cheese.jpg" alt="Illustrative loaded bacon and cheese potato mojos" loading="lazy">
+          <div class="recipe-card-content"><span class="recipe-tag">EXTRA INDULGENCE</span><h3>Loaded Bacon & Cheese</h3><p>Crispy mojos with creamy cheese sauce and savory bacon bits.</p><div class="recipe-meta"><span>◷ 30 min</span><span>Easy</span></div>
+            <details class="recipe-details"><summary>View Recipe <span>＋</span></summary><div class="recipe-detail-body"><b>Suggested ingredients · 2 servings</b><ul><li>2 servings cooked potato mojos</li><li>¼ cup cheese sauce</li><li>2–3 tbsp cooked bacon bits</li><li>Optional: spring onion and grated cheese</li></ul><b>Method</b><ol><li>Arrange hot mojos on a serving plate.</li><li>Warm the cheese sauce gently until pourable.</li><li>Drizzle the sauce over the mojos and scatter bacon bits on top.</li><li>Finish with spring onion or grated cheese if desired. Serve while warm.</li></ol></div></details>
+          </div>
+        </article>
+      </div>
+      <p class="recipe-note">The menu lists Cheese, BBQ, and Sour Cream as flavored options. Final seasoning blends and serving sizes should be confirmed by the Mojoistic team.</p>
+    </section>
+
+    <section class="recipe-section" data-section="extras">
+      <div class="recipe-section-heading">
+        <div><span class="eyebrow">MAKE IT EXTRA DELICIOUS</span><h2>Dip Sauce <span>Add-ons</span></h2><p>Add a creamy dip on the side of your favorite mojos.</p></div>
+        <span class="recipe-section-note">₱10 each · based on the current menu reference</span>
+      </div>
+      <div class="recipe-card-grid recipe-card-grid-dips">
+        <article class="recipe-card-v2" data-category="extras">
+          <img src="images/recipes/cheese-sauce.jpg" alt="Cheese dipping sauce served with crispy potato mojos" loading="lazy">
+          <div class="recipe-card-content">
+            <span class="recipe-tag">DIP ADD-ON</span>
+            <h3>Cheese Sauce</h3>
+            <p>A creamy, savory dip that pairs with crispy original or flavored mojos.</p>
+            <div class="recipe-meta"><span>ADD-ON</span><span>₱10</span></div>
+          </div>
+        </article>
+        <article class="recipe-card-v2" data-category="extras">
+          <img src="images/recipes/garlic-mayo.jpg" alt="Garlic mayonnaise dipping sauce served with crispy potato mojos" loading="lazy">
+          <div class="recipe-card-content">
+            <span class="recipe-tag">DIP ADD-ON</span>
+            <h3>Garlic Mayo</h3>
+            <p>A smooth, garlicky mayo dip for an extra creamy bite.</p>
+            <div class="recipe-meta"><span>ADD-ON</span><span>₱10</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="recipe-note">Add-on prices are shown according to the menu reference provided and should be updated if the final pricing changes.</p>
+    </section>
+
+    <section class="recipe-disclaimer">
+      <div><span class="eyebrow">A NOTE FROM THE MOJOISTIC KITCHEN</span><h2>Made for <span>inspiration.</span></h2><p>These are suggested home-style recipe ideas based on the current menu concepts, not confirmed official Mojoistic recipes. Please test and finalize ingredients, portions, preparation, and food-safety procedures before publishing them as official recipes.</p></div>
+      <div class="recipe-disclaimer-mark">🥔</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand brand-footer" href="index.html" aria-label="Mojoistic home">
+      <img class="site-logo site-logo-footer" src="images/mojoistic-logo.png" alt="Mojoistic logo"
+           onerror="this.hidden=true; this.nextElementSibling.hidden=false;">
+      <span class="brand-fallback" hidden>Mojoistic</span>
+    </a>
+    <p>Good food. Good mood. One crunchy bite at a time.</p>
+    <div class="footer-links"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="contact.html">Contact</a></div>
+    <small>© <span id="year"></span> Mojoistic. All rights reserved.</small>
+  </footer>
+  <script src="script.js"></script>
+  <script>
+    document.querySelectorAll('.recipe-filter').forEach((button) => {
+      button.addEventListener('click', () => {
+        const filter = button.dataset.filter;
+        document.querySelectorAll('.recipe-filter').forEach((item) => item.classList.toggle('active', item === button));
+        document.querySelectorAll('.recipe-card-v2').forEach((card) => {
+          const show = filter === 'all' || card.dataset.category === filter;
+          card.hidden = !show;
+        });
+        document.querySelectorAll('.recipe-section').forEach((section) => {
+          section.hidden = !section.querySelector('.recipe-card-v2:not([hidden])');
+        });
+      });
+    });
+  </script>
+</body>
+</html>
